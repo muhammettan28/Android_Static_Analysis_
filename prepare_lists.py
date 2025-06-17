@@ -20,8 +20,6 @@ def prepare_csv_files(content: str, regex, csv_file) -> None:
             for m_feat in missing_features:
                 feature_file.write(f"\n{m_feat}")
 
-
-
 xml_folder_path = "./xml"
 
 for xml_filename in os.listdir(xml_folder_path):
