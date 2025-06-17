@@ -27,7 +27,6 @@ xml_folder_path = "./xml"
 for xml_filename in os.listdir(xml_folder_path):
     if xml_filename.endswith(".xml"): 
         xml_file_path = os.path.join(xml_folder_path, xml_filename)
-        print("xml_file_path: ",xml_file_path)
         with open(xml_file_path, "r", encoding="utf-8") as file:
             content = file.read()
             prepare_csv_files(content,r'permission\.([\w.]+)', "1_List_Permissions.csv")
