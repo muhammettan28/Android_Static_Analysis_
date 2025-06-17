@@ -1,0 +1,17 @@
+android.appwidget.provider
+android.max_aspect
+com.android.vending.splits.required
+com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION
+com.ijoysoft.ads.library.version
+com.android.stamp.source
+androidx.lifecycle.ProcessLifecycleInitializer
+com.google.android.gms.version
+com.samsung.android.icon_container.has_icon_container
+com.android.vending.derived.apk.id
+com.android.stamp.type
+androidx.emoji2.text.EmojiCompatInitializer
+com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING
+androidx.work.WorkManagerInitializer
+com.android.vending.splits
+com.google.android.gms.ads.APPLICATION_ID
+android.support.FILE_PROVIDER_PATHS

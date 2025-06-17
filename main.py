@@ -102,7 +102,28 @@ def extract_categories(content:str):
     
     write_categories(features)
 
+def write_metadata(features: list[str]):
+    
+    with open("lists/5_List_Metadata.csv","r",encoding="utf-8") as file:
+        content = file.readlines()
+    
+        for cat in content:
+            cat = cat.strip()
+            if cat in features:
+                with open("metadata.csv","a",encoding="utf-8") as category_file:
+                    category_file.write("1,")
+            else:
+                with open("metadata.csv","a",encoding="utf-8") as category_file:
+                    category_file.write("0,")
+    
 
+def extract_metadata(content:str):
+    metadata =re.findall(r'meta-data android:name="([^"]+)"', content) 
+    features : list[str] = []
+    for met in metadata:
+        features.append(met)
+    write_metadata(features)
+    
 with open("AndroidManifest.xml", "r", encoding="utf-8") as file:
     content = file.read()
     #extract_permissions(content)
