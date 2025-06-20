@@ -1,2 +1,4 @@
 *.xml
 .idea/Android_Static_Analysis_.iml
+*:Zone.Identifier
+*.parquet
